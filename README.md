@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Multimedia Development student
+- 🎓 Technical Specialist Multimedia Development
 - 💻 Passionate about Web Development
 - 🤖 Interested in Artificial Intelligence
 - 🐍 Currently learning Python
